@@ -126,3 +126,7 @@ game.start();
 (window as any).Snake = {
   action: (dir: "up" | "down" | "left" | "right") => game.setDirection(dir)
 };
+(window as any).Snake = {
+  action: (dir: "up" | "down" | "left" | "right") => game.setDirection(dir),
+  _instance: game
+};
