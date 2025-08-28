@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>TypeScript Setup</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="game-container">
+    <canvas id="gc" width="400" height="400"></canvas>
+  </div>
+
+  <div class="keys">
+    <button class="up arr" onclick="Snake.action('up')">▲</button>
+    <div>
+      <button class="left arr" onclick="Snake.action('left')">◀</button>
+      <button class="down arr" onclick="Snake.action('down')">▼</button>
+      <button class="right arr" onclick="Snake.action('right')">▶</button>
+    </div>
+  </div>
+    <script src="https://cdn.jsdelivr.net/npm/@babel/standalone/babel.min.js"></script>
+
+  <script type="text/babel" data-type="module" data-presets="typescript" src="game.ts"></script>
+</body>
+</html>
