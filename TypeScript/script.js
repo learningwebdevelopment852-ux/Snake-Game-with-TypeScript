@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+window.addEventListener("load", () => {
   const upBtn = document.getElementById("btn-up");
   const downBtn = document.getElementById("btn-down");
   const leftBtn = document.getElementById("btn-left");
